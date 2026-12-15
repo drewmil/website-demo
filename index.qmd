@@ -1,11 +1,16 @@
 ---
-title: "website-demo"
+title: "Sly Dog Domain"
+image: Slydog.jpeg
+about:
+    template: trestles
+    image-shape: round
+    image-width: 15em
+    links: 
+      - text: Owner's LinkedIn
+      - href: https://www.linkedin.com/in/andrewmilam090/
+    
 ---
 
-This is a Quarto website.
+This is the Sly Dog in her Festive garm.
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
-
-```{r}
-1 + 1
-```
+Please pay respects
